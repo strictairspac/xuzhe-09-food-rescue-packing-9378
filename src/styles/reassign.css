@@ -1,0 +1,8 @@
+/* 改派／装卸登记面板的全局补充样式（组件内样式为 scoped，这里只放跨组件与按钮尺寸） */
+.small-button { min-height: 31px !important; padding-inline: 10px !important; font-size: 12px !important; }
+.reassign-section .app-button.small-button { font-weight: 600 !important; }
+
+@media (max-width: 720px) {
+  .reassign-section .summary-stat { flex-basis: calc(50% - 1px); }
+  .box-head .box-meter { min-width: 100%; order: 3; }
+}

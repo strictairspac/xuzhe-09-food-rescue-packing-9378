@@ -7,6 +7,7 @@ import FieldInput from '../components/FieldInput.vue'
 import ResultPanel from '../components/ResultPanel.vue'
 import ScenarioPicker from '../components/ScenarioPicker.vue'
 import SectionHead from '../components/SectionHead.vue'
+import ReassignPanel from '../components/ReassignPanel.vue'
 
 const app = useWorkspace()
 const scenarioIndex = ref(0)
@@ -49,5 +50,6 @@ function submit() {
       <ResultPanel v-if="run" :result="run.result" />
       <section v-else class="panel"><h2>等待演算</h2><p>{{ meta.method }}</p></section>
     </div>
+    <ReassignPanel />
   </main>
 </template>
